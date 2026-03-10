@@ -1,0 +1,30 @@
+:root{
+--light-clr: #CAF0F8;
+--para-clr: #023E8A;
+--dark-clr:  #003049;
+}
+body{
+    /* background-color: #f4f; */
+    background-color: var(--light-clr);
+}
+h1{
+    /* color:#2b2929; */
+    color: var(--para-clr);
+}
+p{
+    /* color: #345663 */
+    color: var(--dark-clr);
+}
+div {
+  border: 2px solid black;
+}
+
+.big-text {
+  font-size: 25px;   
+}
+
+.special {
+  color: blueviolet;
+  font-size: 25px;
+  font-weight: bold;
+}

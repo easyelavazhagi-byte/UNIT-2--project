@@ -1,0 +1,49 @@
+
+body {
+  background-color: #c4d5d8;
+  font-family: Arial;
+}
+
+
+table {
+  width: 80%;
+  margin: 50px auto;
+  border-collapse: collapse;
+  background-color: slategray; 
+}
+
+
+table, th, td {
+  border: 2px solid #104181;
+}
+
+
+thead {
+  background-color: #010310;
+  color: white;
+}
+ 
+
+th {
+  padding: 15px;
+  font-size: 18px;
+  
+}
+
+
+td {
+  padding: 15px;
+  text-align: center;
+  color: #062c41;
+}
+
+
+tbody tr:nth-child(even) {
+  background-color: antiquewhite;
+}
+
+
+tfoot {
+  background-color: plum;
+  font-weight: bold;
+}

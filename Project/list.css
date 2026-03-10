@@ -1,0 +1,18 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-image: url("hos.im.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+h1{
+    text-align: center;
+    color: purple;
+}
+
+ul{
+    font-size: 20px;
+    color:black;
+}

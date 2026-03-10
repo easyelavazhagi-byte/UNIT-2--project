@@ -1,0 +1,37 @@
+
+.btn{
+    background-color:red;
+}
+    
+
+.btn:hover{
+    background-color: greenyellow;
+   
+}
+
+.cls{
+    background-color: whitesmoke;
+}
+
+.cls:hover{
+    background-color: black;
+    
+}
+
+.indicator {
+    border: 2px solid red;
+    outline: none;
+}
+
+.indicator:focus{
+    border: 2px solid orangered;
+ }
+
+.select-box{
+    width: 100%;
+    padding: 10px;
+    border: 2px solid fuchsia;
+    border-radius: 4px;
+    font-size: 16px;
+    background-color: aqua;
+}
